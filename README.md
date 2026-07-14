@@ -6,6 +6,8 @@ This repository contains my solutions for the **Codebasics Data Engineering Boot
 
 The objective of this project is to design and implement a data warehouse for Vayu Air using SQL Server. The solution covers dimensional modeling, ETL, Slowly Changing Dimensions (SCD Type 2), table partitioning, medallion architecture, and data governance.
 
+Assignment walkthrough link : https://drive.google.com/drive/folders/18Y1uYlN1mrlzrxd6-vVsJuqG1Yl2RrTb?usp=sharing
+
 ---
 
 ## Technologies Used
